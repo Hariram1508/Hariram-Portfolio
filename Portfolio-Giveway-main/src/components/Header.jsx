@@ -12,7 +12,7 @@ const Header = () => {
         {/* Logo */}
         <div>
           <h1 className="text-[2.5rem] font-bold text-[#000] hover:text-[#fe5617] ">
-           Hariram❤️.
+           Hariram.
           </h1>
         </div>
 

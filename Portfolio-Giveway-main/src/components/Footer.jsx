@@ -8,7 +8,7 @@ const Footer = () => {
           © {new Date().getFullYear()} Hariram. All rights reserved.
         </p>
         <p className="text-sm md:text-base font-medium">
-          Made with ❤️ by{" "}
+          Made with by{" "}
           <a href="#" className="underline hover:text-[#ffffff]">
             Hariram
           </a>
