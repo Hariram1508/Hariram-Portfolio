@@ -3,7 +3,7 @@ const Project = () => {
     <div id="project" className="bg-[#ffffff] min-h-screen flex items-center">
       <div className="max-w-[90%] md:max-w-[75%] mx-auto font-inter space-y-10 py-10">
         {/* Header */}
-        <h1 className="text-4xl md:text-5xl font-bold text-center text-[#fe5617]">
+        <h1 className="text-4xl md:text-5xl font-bold text-center text-[rgb(10,10,10)]">
           My Projects
         </h1>
 
@@ -11,35 +11,32 @@ const Project = () => {
         <div className="flex flex-col md:flex-col gap-10">
           {/* PetPals Project */}
           <div className="w-full md:w-1/2 flex flex-col items-center bg-[#F2EFE5] p-6 rounded-2xl shadow-lg">
-            <h1 className="text-[#fe5617] font-extrabold text-[32px] mb-4">
-              PetPals
+            <h1 className="text-[rgb(10,10,10)] font-extrabold text-[32px] mb-4">
+              CarePulse Hospital Management
             </h1>
             <p className="text-lg text-gray-700 mb-4">
-              A MERN stack pet adoption platform where users can adopt pets,
-              view profiles, and connect with animal shelters. Built using
-              MongoDB, Express, React, Node.js, and styled with Tailwind CSS.
+              Full-stack healthcare platform with role-based JWT auth (Patient, Doctor, Admin),
+              specialist search, appointment booking, and digital prescriptions. React 19,Tailwind CSS, Node.js, Express, MongoDB.
             </p>
             <a
-              href="https://petpalsss.netlify.app/login"
-              className="text-[#fe5617] font-bold text-lg hover:underline"
-            >
+              href="https://hospital-management-system-pink-ten.vercel.app/"
+              className="text-[#100b0a] font-bold text-lg hover:underline">
               Live Demo
             </a>
           </div>
 
           {/* Biosta AI Project */}
           <div className="w-full md:w-1/2 flex flex-col place-self-end bg-[#F2EFE5] p-6 rounded-2xl shadow-lg">
-            <h1 className="text-center text-[#fe5617] font-extrabold text-[32px] mb-4">
-              Biosta AI
+            <h1 className="text-center text-[rgb(10,10,10)] font-extrabold text-[32px] mb-4">
+              ShopSphere E-Commerce
             </h1>
             <p className="text-lg text-gray-700 mb-4">
-              An AI-based platform that optimizes user bio data using the Gemini
-              API. Developed with React.js, this app helps users to improve
-              their biological data using advanced AI algorithms.
+              Responsive online storefront built with Next.js and TypeScript featuring product catalog cards, persistent cart,
+              checkout flow, and MongoDB APIs. Next.js, TypeScript, Tailwind CSS, MongoDB.
             </p>
             <a
-              href="https://biosta.netlify.app/"
-              className="text-[#fe5617] text-center font-bold text-lg hover:underline"
+              href="https://shopsphere-ecommerce-chi-teal.vercel.app/"
+              className="text-[#100b0a] text-center font-bold text-lg hover:underline"
             >
               Live Demo
             </a>
@@ -48,15 +45,17 @@ const Project = () => {
         <div className="flex flex-col md:flex-col gap-10">
           {/* PetPals Project */}
           <div className="w-full md:w-1/2 flex flex-col items-center bg-[#F2EFE5] p-6 rounded-2xl shadow-lg">
-            <h1 className="text-[#fe5617] font-extrabold text-[32px] mb-4">
-              Npm-Libray-Logzap
+            <h1 className="text-[rgb(10,10,10)] font-extrabold text-[32px] mb-4">
+              Vehicle Rental System
             </h1>
             <p className="text-lg text-gray-700 mb-4">
-            Logzap is a minimalistic utility that simplifies your JavaScript logging. Instead of cluttering your code with console.log(), just use write() to log any data in a cleaner, more readable way. Perfect for developers who want to streamline their debugging process without compromising on clarity!
+              MERN vehicle rental app with search, type and price filters, date-range
+              booking with automatic price calculation, double-booking check, and admin panel.
+              React, Tailwind CSS, Node.js, Express, MongoDB
             </p>
             <a
-              href="https://www.npmjs.com/package/logzap"
-              className="text-[#fe5617] font-bold text-lg hover:underline"
+              href="https://vehicle-rental-system-zbvi.vercel.app/"
+              className="text-[#100b0a] font-bold text-lg hover:underline"
             >
               Live Demo
             </a>
@@ -69,17 +68,17 @@ const Project = () => {
         <div className="flex flex-col md:flex-col gap-10 mt-10">
           {/* CoderLobby Project */}
           <div className="w-full md:w-1/2 flex flex-col place-self-end items-center bg-[#F2EFE5] p-6 rounded-2xl shadow-lg">
-            <h1 className="text-[#fe5617] font-extrabold text-[32px] mb-4">
-              CoderLobby
+            <h1 className="text-[rgb(10,10,10)] font-extrabold text-[32px] mb-4">
+              Library Management System
             </h1>
             <p className="text-lg text-gray-700 mb-4">
-              A learning platform where users can buy course keys and access
-              full frontend courses. The platform is built using the MERN stack
-              and Firebase for course storage.
+              Role-based library management platform with JWT auth, searchable book catalog,
+              borrow/return due-date tracking, and member/admin dashboards.
+              React, Tailwind CSS, Node.js, Express, MongoDB
             </p>
             <a
-              href="https://coderlobby.tech/"
-              className="text-[#fe5617] font-bold text-lg hover:underline"
+              href="https://library-management-peach-alpha.vercel.app/"
+              className="text-[#100b0a] font-bold text-lg hover:underline"
             >
               Live Demo
             </a>
@@ -87,16 +86,17 @@ const Project = () => {
 
           {/* Cinerate Project */}
           <div className="w-full md:w-1/2 flex flex-col  bg-[#F2EFE5] p-6 rounded-2xl shadow-lg">
-            <h1 className="text-center text-[#fe5617] font-extrabold text-[32px] mb-4">
-              Cinerate
+            <h1 className="text-center text-[rgb(10,10,10)] font-extrabold text-[32px] mb-4">
+              Student Attendance System
             </h1>
             <p className="text-lg text-gray-700 mb-4">
-              A movie platform where users can browse movies, view details, and
-              ratings. Built using React.js and the TMDb API for movie data.
+             Attendance tracker with daily status marking, low-attendance (75%) 
+              alerts, date-range percentage analytics, and Excel CSV export.
+              React, Tailwind CSS, Node.js, Express, MongoDB
             </p>
             <a
-              href="https://cinerates.netlify.app/"
-              className="text-center text-[#fe5617] font-bold text-lg hover:underline"
+              href="https://client-seven-mu-67.vercel.app/"
+              className="text-center text-[#100b0a] font-bold text-lg hover:underline"
             >
               Live Demo
             </a>
@@ -107,17 +107,17 @@ const Project = () => {
         <div className="flex flex-col md:flex-col gap-10 mt-10">
           {/* React Weather Pro Project */}
           <div className="w-full md:w-1/2 flex flex-col place-self-end items-center bg-[#F2EFE5] p-6 rounded-2xl shadow-lg">
-            <h1 className="text-[#fe5617] font-extrabold text-[32px] mb-4">
-              React Weather Pro
+            <h1 className="text-[rgb(10,10,10)] font-extrabold text-[32px] mb-4">
+              LIFEFLOW-BLOOD-BANK
             </h1>
             <p className="text-lg text-gray-700 mb-4">
-              A weather app that shows current weather based on the city
-              searched. Built with React.js, utilizing OpenWeatherMap API to
-              fetch real-time weather data.
+              A comprehensive blood bank management system with donor registration,
+              blood inventory tracking, and request management.
+              React, Tailwind CSS, Node.js, Express, MongoDB
             </p>
             <a
-              href="https://weatherfixpro.netlify.app/"
-              className="text-[#fe5617] font-bold text-lg hover:underline"
+              href="https://lifeflow-blood-bank-vert.vercel.app/"
+              className="text-[#100b0a] font-bold text-lg hover:underline"
             >
               Live Demo
             </a>
@@ -125,17 +125,16 @@ const Project = () => {
 
           {/* Landing Pages Bundle */}
           <div className="w-full md:w-1/2 flex flex-col  bg-[#F2EFE5] p-6 rounded-2xl shadow-lg">
-            <h1 className="text-center text-[#fe5617] font-extrabold text-[32px] mb-4">
-              Landing Pages Bundle
+            <h1 className="text-center text-[rgb(10,10,10)] font-extrabold text-[32px] mb-4">
+              Smart Restaurant Management
             </h1>
             <p className="text-lg text-gray-700 mb-4">
-              A collection of landing pages created using HTML, CSS, JavaScript,
-              Bootstrap, and Tailwind CSS. Includes multiple responsive and
-              engaging layouts.
+              Full-stack restaurant web application with authentication, menu management, table booking,
+              and food ordering workflows. React, Node.js, Express, MongoDB
             </p>
             <a
-              href="https://github.com/AMOHAMMEDIMRAN/Amazing-Landing-Page"
-              className="text-center text-[#fe5617] font-bold text-lg hover:underline"
+              href="https://restaurant-management-sepia-one.vercel.app/ "
+              className="text-center text-[#100b0a] font-bold text-lg hover:underline"
             >
               Live Demo
             </a>

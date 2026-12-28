@@ -42,8 +42,7 @@ import {
             passionate Full stack developer 
             <span className="font-bold text-[#fe5617]"> </span>
             <span className="font-bold text-[#fe5617]"></span> 
-             Currently, I’m a Final year B.E student in
-            Computer Science Engineering.
+             I am Hariram N, a passionate Computer Science and Engineering graduate (2022–2026) and Full Stack Developer who grows by building real-world web and mobile applications. I enjoy solving problems, creating meaningful digital solutions, and continuously developing my skills across both frontend interfaces and backend APIs with a strong focus on usability and performance.
           </p>
           {/* Skills Section */}
           <div className="space-y-8">

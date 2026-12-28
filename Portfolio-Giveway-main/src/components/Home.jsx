@@ -9,7 +9,7 @@ const Home = () => {
         {/* Left Section */}
         <div className="order-2 lg:order-1 flex flex-col items-center md:items-start justify-start space-y-5 text-center md:text-left">
           <h1 className="text-3xl md:text-5xl font-bold">
-            I’m <span className="text-[#fe5617]">Hariram</span>
+            I’m <span className="text-[#fe5617]">Hariram N</span>
           </h1>
           <h2 className="text-2xl md:text-3xl font-bold flex gap-2">
             <span className="text-[#fe5617]">I’m a</span>
@@ -18,7 +18,7 @@ const Home = () => {
                 strings: [
                   "coder.",
                   "Developer.",
-                  "Designer.",
+                  
                   
                 ],
                 autoStart: true,
@@ -39,7 +39,7 @@ const Home = () => {
           <div className=" flex flex-col space-y-3 md:space-y-0 md:flex-row md:gap-6 text-lg md:text-xl font-semibold ">
             <div className="flex items-center gap-3">
               <FaLocationDot className="text-[#fe5617]" size={20} />
-              <span>Cuddalore</span>
+              <span>Chennai, India</span>
             </div>
             <div className="flex items-center gap-3">
               <FaPhoneAlt className="text-[#fe5617]" size={20} />
@@ -60,7 +60,7 @@ const Home = () => {
         <div className="order-1 lg:order-2 flex justify-end items-center">
           <img
             className="w-[85%] rounded-[50px]"
-            src="/photo.jpg"
+            src="/profile.jpeg"
             alt="Profile"
           />
         </div>
