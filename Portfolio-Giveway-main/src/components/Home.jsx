@@ -43,7 +43,7 @@ const Home = () => {
           <div className="flex flex-col sm:flex-row flex-wrap justify-center md:justify-start gap-4 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300">
             <div className="flex items-center justify-center gap-2">
               <FaLocationDot className="text-[#fe5617]" size={16} />
-              <span>Chennai, India</span>
+              <span>Chennai,India</span>
             </div>
             <a
               href="tel:9025489048"
@@ -57,7 +57,7 @@ const Home = () => {
               className="flex items-center justify-center gap-2 hover:text-[#fe5617] transition-colors"
             >
               <FaEnvelope className="text-[#fe5617]" size={16} />
-              <span>hariaramhariaram@gmail.com</span>
+              <span>hariramhariramn2004@gmail.com</span>
             </a>
           </div>
 

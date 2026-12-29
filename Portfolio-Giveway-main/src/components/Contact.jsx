@@ -113,7 +113,7 @@ const Contact = () => {
                 className="flex items-center gap-3 hover:text-[#fe5617] transition-colors break-all"
               >
                 <FaEnvelope className="text-[#fe5617] shrink-0" size={19} />
-                <span>hariaramhariaram@gmail.com</span>
+                <span>hariramhariramn2004@gmail.com</span>
               </a>
             </div>
 

@@ -4,7 +4,7 @@ import { FaExternalLinkAlt } from "react-icons/fa";
 const PROJECTS = [
   {
     title: "CarePulse Hospital Management",
-    category: "MERN",
+    category: "Full Stack",
     description:
       "Full-stack healthcare platform with role-based JWT auth (Patient, Doctor, Admin), specialist search, appointment booking, and digital prescriptions.",
     tech: ["React 19", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
@@ -20,7 +20,7 @@ const PROJECTS = [
   },
   {
     title: "Vehicle Rental System",
-    category: "MERN",
+    category: "Full Stack",
     description:
       "MERN vehicle rental app with search, type and price filters, date-range booking with automatic price calculation, double-booking check, and admin panel.",
     tech: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
@@ -28,7 +28,7 @@ const PROJECTS = [
   },
   {
     title: "Library Management System",
-    category: "MERN",
+    category: "Full Stack",
     description:
       "Role-based library management platform with JWT auth, searchable book catalog, borrow/return due-date tracking, and member/admin dashboards.",
     tech: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
@@ -36,7 +36,7 @@ const PROJECTS = [
   },
   {
     title: "Student Attendance System",
-    category: "MERN",
+    category: "Full Stack",
     description:
       "Attendance tracker with daily status marking, low-attendance (75%) alerts, date-range percentage analytics, and Excel CSV export.",
     tech: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
@@ -44,7 +44,7 @@ const PROJECTS = [
   },
   {
     title: "LifeFlow Blood Bank",
-    category: "MERN",
+    category: "Full Stack",
     description:
       "Comprehensive blood bank management system with donor registration, blood inventory tracking, and request management.",
     tech: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
@@ -52,7 +52,7 @@ const PROJECTS = [
   },
   {
     title: "Smart Restaurant Management",
-    category: "MERN",
+    category: "Full Stack",
     description:
       "Full-stack restaurant web application with authentication, menu management, table booking, and food ordering workflows.",
     tech: ["React", "Node.js", "Express", "MongoDB"],
@@ -60,7 +60,7 @@ const PROJECTS = [
   },
 ];
 
-const FILTERS = ["All", "MERN", "Next.js"];
+const FILTERS = ["All", "Full Stack", "Next.js"];
 
 const Project = () => {
   const [activeFilter, setActiveFilter] = useState("All");
