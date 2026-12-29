@@ -9,6 +9,7 @@ const PROJECTS = [
       "Full-stack healthcare platform with role-based JWT auth (Patient, Doctor, Admin), specialist search, appointment booking, and digital prescriptions.",
     tech: ["React 19", "Tailwind CSS", "Node.js", "Express", "MongoDB"],
     liveUrl: "https://hospital-management-system-pink-ten.vercel.app/",
+    GithubUrl: "https://github.com/hariram-hariramn/CarePulse-Hospital-Management",
   },
   {
     title: "ShopSphere E-Commerce",
