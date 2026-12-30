@@ -61,7 +61,7 @@ const Header = () => {
           className="cursor-pointer"
         >
           <span className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white hover:text-[#fe5617] dark:hover:text-[#fe5617] transition-colors">
-            Hariram<span className="text-[#fe5617]">.</span>
+            Hariram N<span className="text-[#fe5617]">.</span>
           </span>
         </Link>
 

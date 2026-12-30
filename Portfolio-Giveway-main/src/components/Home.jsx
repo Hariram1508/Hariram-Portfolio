@@ -36,7 +36,7 @@ const Home = () => {
           <p className="text-base md:text-lg text-gray-600 dark:text-gray-400 leading-relaxed max-w-xl">
             A passionate Full Stack Developer dedicated to building fast,
             user-friendly web applications. I thrive on learning new
-            technologies and sharing knowledge as a tutor and content creator.
+            technologies and sharing knowledge as a tutor.
           </p>
 
           {/* Contact Details */}
