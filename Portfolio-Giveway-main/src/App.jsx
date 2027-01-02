@@ -1,13 +1,18 @@
 import About from "./components/About";
+import BackToTop from "./components/BackToTop";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Home from "./components/Home";
 import Project from "./components/Project";
+import Reveal from "./components/Reveal";
+import ScrollProgress from "./components/ScrollProgress";
 
 const App = () => {
   return (
     <div className="relative min-h-screen bg-[#09090b] text-gray-100 overflow-x-clip">
+      <ScrollProgress />
+
       {/* Ambient Background Dots & Glow Orbs */}
       <div className="pointer-events-none fixed inset-0 bg-grid-dots opacity-70" />
       <div className="pointer-events-none fixed -top-32 -left-32 w-[28rem] h-[28rem] rounded-full bg-[#fe5617]/25 blur-[120px]" />
@@ -18,12 +23,20 @@ const App = () => {
         <Header />
         <main>
           <Home />
-          <About />
-          <Project />
-          <Contact />
+          <Reveal>
+            <About />
+          </Reveal>
+          <Reveal>
+            <Project />
+          </Reveal>
+          <Reveal>
+            <Contact />
+          </Reveal>
         </main>
         <Footer />
       </div>
+
+      <BackToTop />
     </div>
   );
 };
