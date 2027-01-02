@@ -96,10 +96,12 @@ const About = () => {
               <h3 className="text-xl font-extrabold text-white">
                 B.E. Computer Science & Engineering
               </h3>
-              <p className="text-sm text-gray-400">
-                Focused on full-stack web architecture, REST APIs, database
-                design, and modern JavaScript ecosystems.
+              <p className="text-sm font-medium text-gray-300">
+                Jaya Engineering College
               </p>
+              <span className="inline-block mt-2 text-xs font-bold px-3 py-1 rounded-full bg-[#fe5617]/15 text-[#ff8455] border border-[#fe5617]/30">
+                CGPA: 8.5
+              </span>
             </div>
           </div>
         </div>
