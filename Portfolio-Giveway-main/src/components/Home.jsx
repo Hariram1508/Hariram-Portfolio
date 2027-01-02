@@ -7,94 +7,116 @@ const Home = () => {
   return (
     <section
       id="home"
-      className="bg-white dark:bg-neutral-950 min-h-[calc(100vh-68px)] flex items-center transition-colors duration-300"
+      className="min-h-[calc(100vh-88px)] flex items-center py-12 md:py-16"
     >
-      <div className="max-w-[90%] lg:max-w-[85%] mx-auto py-12 md:py-16 font-inter grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14 items-center">
+      <div className="max-w-[92%] lg:max-w-[85%] mx-auto font-inter grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14 items-center">
         {/* Left Section */}
         <div className="order-2 md:order-1 flex flex-col items-center md:items-start space-y-6 text-center md:text-left">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-[#fe5617]/10 text-[#fe5617] text-sm font-semibold">
-            Available for Full Stack Opportunities
+          <span className="glass-card inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-[#ff9369]">
+            <span className="w-2 h-2 rounded-full bg-[#fe5617] animate-pulse" />
+            Full Stack Developer • CSE 2022–2026
           </span>
 
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 dark:text-white">
-            I’m <span className="text-[#fe5617]">Hariram N</span>
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.1]">
+            Building{" "}
+            <span className="bg-gradient-to-r from-[#fe5617] via-[#ff8a4c] to-amber-300 bg-clip-text text-transparent">
+              Digital Products
+            </span>{" "}
+            That Scale
           </h1>
 
-          <h2 className="text-2xl md:text-3xl font-bold flex items-center gap-2 text-gray-800 dark:text-gray-200">
-            <span className="text-[#fe5617]">I’m a</span>
-            <Typewriter
-              options={{
-                strings: ["Full Stack Developer.", "Coder.", "Problem Solver."],
-                autoStart: true,
-                loop: true,
-                delay: 55,
-                deleteSpeed: 30,
-              }}
-            />
+          <h2 className="text-xl sm:text-2xl font-bold flex items-center gap-2 text-gray-200 min-h-[2rem]">
+            <span className="text-gray-400">I’m Hariram N —</span>
+            <span className="text-[#ff8455]">
+              <Typewriter
+                options={{
+                  strings: ["Developer.", "Coder.", "Problem Solver."],
+                  autoStart: true,
+                  loop: true,
+                  delay: 55,
+                  deleteSpeed: 30,
+                }}
+              />
+            </span>
           </h2>
 
-          <p className="text-base md:text-lg text-gray-600 dark:text-gray-400 leading-relaxed max-w-xl">
-            A passionate Full Stack Developer dedicated to building fast,
-            user-friendly web applications. I thrive on learning new
-            technologies and sharing knowledge as a tutor.
+          <p className="text-sm sm:text-base lg:text-lg text-gray-400 leading-relaxed max-w-xl">
+            Crafting sleek React & Next.js interfaces backed by reliable Node.js,
+            Express, and MongoDB APIs. Focused on performance, clean UX, and
+            real-world impact.
           </p>
 
-          {/* Contact Details */}
-          <div className="flex flex-col sm:flex-row flex-wrap justify-center md:justify-start gap-4 text-sm md:text-base font-medium text-gray-700 dark:text-gray-300">
-            <div className="flex items-center justify-center gap-2">
-              <FaLocationDot className="text-[#fe5617]" size={16} />
-              <span>Chennai,India</span>
-            </div>
+          {/* Glass Contact Pills */}
+          <div className="flex flex-wrap justify-center md:justify-start gap-3 text-xs sm:text-sm font-medium text-gray-300">
+            <span className="glass-card inline-flex items-center gap-2 px-3.5 py-2 rounded-xl">
+              <FaLocationDot className="text-[#fe5617]" size={14} />
+              Chennai, India
+            </span>
             <a
               href="tel:9025489048"
-              className="flex items-center justify-center gap-2 hover:text-[#fe5617] transition-colors"
+              className="glass-card inline-flex items-center gap-2 px-3.5 py-2 rounded-xl hover:border-[#fe5617]/50 transition-colors"
             >
-              <FaPhoneAlt className="text-[#fe5617]" size={15} />
-              <span>9025489048</span>
+              <FaPhoneAlt className="text-[#fe5617]" size={13} />
+              9025489048
             </a>
             <a
               href="mailto:hariaramhariaram@gmail.com"
-              className="flex items-center justify-center gap-2 hover:text-[#fe5617] transition-colors"
+              className="glass-card inline-flex items-center gap-2 px-3.5 py-2 rounded-xl hover:border-[#fe5617]/50 transition-colors break-all"
             >
-              <FaEnvelope className="text-[#fe5617]" size={16} />
-              <span>hariramhariramn2004@gmail.com</span>
+              <FaEnvelope className="text-[#fe5617]" size={14} />
+              hariaramhariaram@gmail.com
             </a>
           </div>
 
           {/* CTA Buttons */}
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-2">
-            <a
-              href="https://drive.google.com/drive/u/0/folders/1tfcCifv5hQqDBVKuHZC0DM3LL6M-dOEi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#fe5617] text-white px-6 py-3 rounded-2xl font-bold shadow-lg shadow-[#fe5617]/25 hover:bg-[#d44810] transition-all"
-            >
-              <FaDownload size={15} />
-              <span>Download CV</span>
-            </a>
-
             <Link
               to="project"
               smooth={true}
               duration={500}
-              offset={-70}
-              className="inline-flex items-center gap-2 cursor-pointer border-2 border-gray-200 dark:border-neutral-700 text-gray-900 dark:text-gray-100 px-6 py-2.5 rounded-2xl font-bold hover:border-[#fe5617] hover:text-[#fe5617] dark:hover:border-[#fe5617] dark:hover:text-[#fe5617] transition-all"
+              offset={-90}
+              className="inline-flex items-center gap-2 cursor-pointer bg-[#fe5617] text-white px-6 py-3 rounded-2xl text-sm font-bold shadow-[0_0_28px_rgba(254,86,23,0.45)] hover:bg-[#ff6a2e] transition-all"
             >
-              <span>View Projects</span>
-              <FaArrowRight size={14} />
+              <span>Explore Projects</span>
+              <FaArrowRight size={13} />
             </Link>
+
+            <a
+              href="https://drive.google.com/drive/u/0/folders/1tfcCifv5hQqDBVKuHZC0DM3LL6M-dOEi"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="glass-card glass-card-hover inline-flex items-center gap-2 text-white px-6 py-3 rounded-2xl text-sm font-bold"
+            >
+              <FaDownload size={13} />
+              <span>Download CV</span>
+            </a>
           </div>
         </div>
 
-        {/* Right Section */}
+        {/* Right Section: Glass Framed Portrait */}
         <div className="order-1 md:order-2 flex justify-center md:justify-end">
-          <div className="relative w-[78%] sm:w-[65%] md:w-[85%] max-w-md">
-            <div className="absolute -inset-3 rounded-[54px] bg-[#fe5617]/15 blur-xl" />
-            <img
-              className="relative w-full aspect-square object-cover rounded-[44px] border-4 border-[#F2EFE5] dark:border-neutral-800 shadow-2xl"
-              src="/profile.jpeg"
-              alt="Hariram N portrait"
-            />
+          <div className="relative w-[78%] sm:w-[62%] md:w-[86%] max-w-md">
+            <div className="absolute -inset-4 rounded-[44px] bg-gradient-to-tr from-[#fe5617]/40 via-violet-500/30 to-sky-400/20 blur-2xl" />
+            <div className="relative glass-card rounded-[38px] p-3">
+              <img
+                className="w-full aspect-square object-cover rounded-[28px]"
+                src="/profile.jpeg"
+                alt="Hariram N portrait"
+              />
+              {/* Floating mini glass stat */}
+              <div className="absolute -bottom-4 -left-4 glass-card rounded-2xl px-4 py-2.5 shadow-xl">
+                <div className="text-lg font-black text-white">7+</div>
+                <div className="text-[11px] font-semibold text-gray-300">
+                  Live Projects
+                </div>
+              </div>
+              <div className="absolute -top-4 -right-4 glass-card rounded-2xl px-4 py-2.5 shadow-xl">
+                <div className="text-sm font-black text-[#ff8455]">MERN</div>
+                <div className="text-[11px] font-semibold text-gray-300">
+                  & Next.js
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

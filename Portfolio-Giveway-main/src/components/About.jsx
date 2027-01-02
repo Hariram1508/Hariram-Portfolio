@@ -20,27 +20,30 @@ import {
 const SKILL_GROUPS = [
   {
     title: "Frontend",
+    accent: "text-[#ff8455]",
     skills: [
       { name: "HTML5", icon: FaHtml5, color: "text-[#e34c26]" },
-      { name: "CSS3", icon: FaCss3Alt, color: "text-[#264de4]" },
-      { name: "JavaScript", icon: FaJsSquare, color: "text-[#f7df1e]" },
+      { name: "CSS3", icon: FaCss3Alt, color: "text-[#3b82f6]" },
+      { name: "JavaScript", icon: FaJsSquare, color: "text-[#facc15]" },
       { name: "React.js", icon: FaReact, color: "text-[#61dbfb]" },
-      { name: "Next.js", icon: SiNextdotjs, color: "text-gray-900 dark:text-white" },
-      { name: "Redux", icon: SiRedux, color: "text-[#764abc]" },
+      { name: "Next.js", icon: SiNextdotjs, color: "text-white" },
+      { name: "Redux", icon: SiRedux, color: "text-[#a855f7]" },
       { name: "Tailwind CSS", icon: SiTailwindcss, color: "text-[#38bdf8]" },
-      { name: "Bootstrap", icon: SiBootstrap, color: "text-[#563d7c] dark:text-[#9c7cf4]" },
+      { name: "Bootstrap", icon: SiBootstrap, color: "text-[#9c7cf4]" },
     ],
   },
   {
     title: "Backend & Database",
+    accent: "text-violet-400",
     skills: [
       { name: "Node.js", icon: FaNode, color: "text-[#68a063]" },
-      { name: "Express.js", icon: SiExpress, color: "text-gray-900 dark:text-white" },
-      { name: "MongoDB", icon: SiMongodb, color: "text-[#47a248]" },
+      { name: "Express.js", icon: SiExpress, color: "text-white" },
+      { name: "MongoDB", icon: SiMongodb, color: "text-[#4ade80]" },
     ],
   },
   {
     title: "Design & Tools",
+    accent: "text-sky-400",
     skills: [
       { name: "Figma", icon: FaFigma, color: "text-[#F24E1E]" },
       { name: "Canva", icon: SiCanva, color: "text-[#00d1b2]" },
@@ -50,72 +53,91 @@ const SKILL_GROUPS = [
 
 const About = () => {
   return (
-    <section
-      id="about"
-      className="bg-white dark:bg-neutral-950 py-20 transition-colors duration-300"
-    >
-      <div className="max-w-[90%] lg:max-w-[80%] mx-auto font-inter space-y-14">
-        {/* Header */}
-        <div className="text-center space-y-4">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-[#fe5617]">
+    <section id="about" className="py-16 md:py-20">
+      <div className="max-w-[92%] lg:max-w-[85%] mx-auto font-inter space-y-10">
+        {/* Heading */}
+        <div className="text-center space-y-3">
+          <span className="glass-card inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-[#ff8455]">
             About Me
-          </h2>
-          <p className="text-base md:text-lg text-gray-600 dark:text-gray-400 leading-relaxed max-w-3xl mx-auto">
-            I am{" "}
-            <span className="font-bold text-gray-900 dark:text-white">
-              Hariram N
+          </span>
+          <h2 className="text-3xl sm:text-5xl font-black text-white">
+            Turning Ideas into{" "}
+            <span className="bg-gradient-to-r from-[#fe5617] to-amber-300 bg-clip-text text-transparent">
+              Full-Stack Reality
             </span>
-            , a passionate Computer Science and Engineering graduate (2022–2026)
-            and Full Stack Developer who grows by building real-world web and
-            mobile applications. I enjoy solving problems, creating meaningful
-            digital solutions, and continuously sharpening my skills across
-            frontend interfaces and backend APIs with a strong focus on
-            usability and performance.
-          </p>
+          </h2>
         </div>
 
-        {/* Education Highlight */}
-        <div className="max-w-2xl mx-auto bg-[#F2EFE5] dark:bg-neutral-900 border border-transparent dark:border-neutral-800 rounded-2xl p-6 flex items-start gap-4 shadow-sm">
-          <div className="p-3 rounded-xl bg-[#fe5617]/15 text-[#fe5617] shrink-0">
-            <FaGraduationCap size={26} />
+        {/* Bio + Education Row */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-5">
+          <div className="md:col-span-7 glass-card glass-card-hover rounded-3xl p-6 sm:p-8 flex flex-col justify-center space-y-4">
+            <h3 className="text-xl sm:text-2xl font-bold text-white">
+              Hey, I’m Hariram N
+            </h3>
+            <p className="text-sm sm:text-base text-gray-300 leading-relaxed">
+              A passionate Computer Science and Engineering graduate (2022–2026)
+              and Full Stack Developer who grows by building real-world web and
+              mobile applications. I enjoy solving problems, crafting sleek user
+              interfaces, and engineering scalable backend APIs with a strong
+              focus on usability and performance.
+            </p>
           </div>
-          <div>
-            <h3 className="text-lg md:text-xl font-bold text-gray-900 dark:text-white">
-             B.E.Computer Science and Engineering  
-            </h3>
-            <h3 className="text-lg md:text-xl font-bold text-gray-900 dark:text-white">
-             Jaya Engineering College  CGPA: 8.5
-            </h3>
-            <p className="text-sm md:text-base font-semibold text-[#fe5617] mt-0.5">
-              2022 – 2026 
-            </p>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
-              Focused on full-stack web development, REST APIs, database design,
-              and modern JavaScript frameworks.
-            </p>
+
+          <div className="md:col-span-5 glass-card glass-card-hover rounded-3xl p-6 sm:p-8 flex flex-col justify-between gap-4">
+            <div className="flex items-center justify-between">
+              <span className="p-3 rounded-2xl bg-[#fe5617]/20 text-[#ff8455] border border-[#fe5617]/30">
+                <FaGraduationCap size={24} />
+              </span>
+              <span className="text-xs font-bold px-3 py-1 rounded-full bg-white/10 text-gray-200">
+                2022 – 2026
+              </span>
+            </div>
+            <div className="space-y-1.5">
+              <h3 className="text-xl font-extrabold text-white">
+                B.E. Computer Science & Engineering
+              </h3>
+              <p className="text-sm text-gray-400">
+                Focused on full-stack web architecture, REST APIs, database
+                design, and modern JavaScript ecosystems.
+              </p>
+            </div>
           </div>
         </div>
 
-        {/* Categorized Skills */}
-        <div className="space-y-10">
-          <h3 className="text-2xl md:text-3xl font-bold text-center text-gray-900 dark:text-white">
-            My <span className="text-[#fe5617]">Skills</span>
+        {/* Skills Glass Panels */}
+        <div className="space-y-5">
+          <h3 className="text-2xl sm:text-3xl font-bold text-center text-white">
+            Tech <span className="text-[#ff8455]">Stack</span>
           </h3>
 
-          <div className="space-y-8">
-            {SKILL_GROUPS.map((group) => (
-              <div key={group.title} className="space-y-4">
-                <h4 className="text-sm font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 text-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            {SKILL_GROUPS.map((group, idx) => (
+              <div
+                key={group.title}
+                className={`glass-card glass-card-hover rounded-3xl p-6 space-y-5 ${
+                  idx === 0 ? "lg:col-span-6" : "lg:col-span-3"
+                }`}
+              >
+                <h4
+                  className={`text-xs font-bold uppercase tracking-widest ${group.accent}`}
+                >
                   {group.title}
                 </h4>
-                <div className="flex flex-wrap justify-center gap-4">
+
+                <div
+                  className={`grid gap-3 ${
+                    idx === 0 ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-1"
+                  }`}
+                >
                   {group.skills.map(({ name, icon: Icon, color }) => (
                     <div
                       key={name}
-                      className="w-28 sm:w-32 flex flex-col items-center gap-2.5 p-4 rounded-2xl bg-[#F2EFE5] dark:bg-neutral-900 border border-transparent dark:border-neutral-800 hover:border-[#fe5617]/60 hover:-translate-y-1 transition-all duration-200 shadow-sm"
+                      className={`rounded-2xl bg-white/[0.04] border border-white/[0.08] p-3 flex items-center gap-3 hover:bg-white/[0.08] transition-colors ${
+                        idx === 0 ? "flex-col justify-center text-center py-4" : ""
+                      }`}
                     >
-                      <Icon size={36} className={color} />
-                      <span className="text-xs sm:text-sm font-semibold text-gray-800 dark:text-gray-200">
+                      <Icon size={idx === 0 ? 28 : 22} className={color} />
+                      <span className="text-xs sm:text-sm font-semibold text-gray-200">
                         {name}
                       </span>
                     </div>
